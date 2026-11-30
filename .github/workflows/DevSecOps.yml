@@ -1,0 +1,10 @@
+name: Final DevSecOps pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  scan-after-commit-job:
+      uses: ./.github/workflows/pre-commit-secret-scan.yml
